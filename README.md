@@ -233,6 +233,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**social-media-research-skills**](https://github.com/ScrapeCreators/social-media-research-skills) - (6.7k ⭐) - Social-media research skills for AI agents powered by ScrapeCreators.
 - [**dev-browser**](https://github.com/SawyerHood/dev-browser) - (6.7k ⭐) - A Claude Skill to give your agent the ability to use a web browser.
 - [**asd-ste100-skill**](https://github.com/danyuchn/asd-ste100-skill) - (6.7k ⭐) - Claude Code skill that applies ASD-STE100 Simplified Technical English rules to ambiguous instructions for agents.
+- [**asd-ste100-hebrew-skill**](https://github.com/g4lb/asd-ste100-hebrew-skill) - (3 ⭐) - Hebrew port of asd-ste100-skill that rewrites ambiguous Hebrew agent text into Simplified Technical Hebrew, with a Hebrew linter.
 - [**n8n-skills**](https://github.com/czlonkowski/n8n-skills) - (6.7k ⭐) - n8n skillset for Claude Code to build flawless n8n workflows.
 - [**everything-claude-code**](https://github.com/WorldFlowAI/everything-claude-code) - (6.6k ⭐) - A Claude Code toolkit with agents, skills, hooks, commands, rules, and MCP configurations for day-to-day development.
 - [**ip-as-logo-skill**](https://github.com/s1dashu/ip-as-logo-skill) - (6.6k ⭐) - Agent Skill for generating simple, rounded IP mascot logos with subtle neo-skeuomorphic styling.
