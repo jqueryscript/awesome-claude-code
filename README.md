@@ -115,6 +115,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Agent-Fusion**](https://github.com/krokozyab/Agent-Fusion) - (74 ⭐) - A multi-agent orchestration system that enables Claude Code, Codex CLI, Amazon Q Developer, and Gemini Code Assist to collaborate bidirectionally through intelligent task routing and consensus-based decision making.
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
 - [**AgentCheck**](https://github.com/devlyai/AgentCheck) - (48 ⭐) - Local AI-powered code review agents for Claude Code.
+- [**Aixle Flow**](https://github.com/AixleHQ/flow) - (41 ⭐) - Self-hosted Kanban board that runs Claude Code, Codex and other CLI coding agents in isolated containers, with one durable workflow per card, approval gates and per-run cost tracking.
 - [**claude-agents**](https://github.com/tddworks/claude-agents) - (20 ⭐) - A collection of specialized AI agents for Claude Code that enhance software development workflows with focused expertise in specific domains.
 
 ---
