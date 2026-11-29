@@ -879,6 +879,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**pyccsl**](https://github.com/wolfdenpublishing/pyccsl) - (83 ⭐) - Python Claude Code Status Line (PyCCSL, pronounced "pixel").
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
+- [**agent-wrapped**](https://github.com/novastudio1shop-source/agent-wrapped) - (0 ⭐) - A year-in-review for Claude Code in one offline HTML file: reads local JSONL logs in the browser and reports tokens, models, tools, a share card, and where usage was lost to cache rebuilds, oversized context and large tool results. Free; an optional paid version adds per-session detail.
 
 ---
 
