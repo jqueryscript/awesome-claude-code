@@ -742,6 +742,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
+- [**clawleak**](https://github.com/tranhoangtu-it/clawleak) - Zero-dependency, 100% offline secret scanner, lossless JSON/JSONL AST redactor, and Claude Code `PreToolUse` hook that detects and blocks leaked plaintext credentials.
 ---
 
 ## 💻 IDE & Editor Integrations
