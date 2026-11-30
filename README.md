@@ -888,6 +888,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**pyccsl**](https://github.com/wolfdenpublishing/pyccsl) - (83 ⭐) - Python Claude Code Status Line (PyCCSL, pronounced "pixel").
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
+- [**tokentop**](https://github.com/T0prakss/tokentop) - (1 ⭐) - Zero-dependency, htop-style terminal dashboard for live Claude Code sessions, showing per-session cost, burn rate, tool calls, and daily reports from local logs.
 
 ---
 
