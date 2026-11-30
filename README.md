@@ -52,6 +52,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**agents**](https://github.com/wshobson/agents) - (42.7k ⭐) - A collection of production-ready subagents for Claude Code.
 - [**oh-my-claudecode**](https://github.com/Yeachan-Heo/oh-my-claudecode) - (41.0k ⭐) - Teams-first multi-agent orchestration for Claude Code.
 - [**paseo**](https://github.com/getpaseo/paseo) - (24.4k ⭐) - Self-hosted interface for running Claude Code, Codex, Copilot, OpenCode, and Pi agents from desktop or mobile.
+- [**Archon**](https://github.com/coleam00/Archon) - (24.0k ⭐) - Self-hosted workflow runner that coordinates Claude Code and other coding agents with YAML-defined steps, scripts, and human approval gates.
 - [**agent-orchestrator**](https://github.com/OrchestratorInc/agent-orchestrator) - (14.9k ⭐) - Workspace for planning, running, and supervising coding-agent teams across desktop, web, mobile, and cloud.
 - [**agent-orchestrator**](https://github.com/Untrivial-ai/agent-orchestrator) - (14.9k ⭐) - Plan, run, and supervise coding agents with separate workspaces, live Kanban tracking, pull requests, CI runs, and reviews.
 - [**agents**](https://github.com/contains-studio/agents) - (12.4k ⭐) - A comprehensive collection of specialized AI agents designed to accelerate and enhance every aspect of rapid development.
@@ -343,6 +344,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Deep-Research-skills**](https://github.com/Weizhena/Deep-Research-skills) - (2.6k ⭐) - Structured deep research skill for Claude Code, OpenCode, and Codex, with human-in-the-loop controls for research workflows.
 - [**learning-opportunities**](https://github.com/DrCatHicks/learning-opportunities) - (2.6k ⭐) - A Claude or Codex skill for deliberate skill development during AI-assisted coding.
 - [**interview-coach-skill**](https://github.com/noamseg/interview-coach-skill) - (2.6k ⭐) - Claude Code interview coach for the full job-search lifecycle, from JD analysis and resume optimization through mock interviews and post-offer negotiation.
+- [**100x Engineer**](https://github.com/DeadInternetStudios/100x-engineer-skill) - (2.6k ⭐) - Coding skill that turns requirements into testable properties, checks them as code changes, and records the results in a verification ledger.
 - [**story-to-handdrawn-video**](https://github.com/gnipbao/story-to-handdrawn-video) - (2.5k ⭐) - Agent skill that turns Chinese stories or ordered images into hand-drawn diary-comic animations.
 - [**Apify Agent Skills**](https://github.com/apify/agent-skills) - (2.5k ⭐) - Production-grade web scraping and automation skills for AI coding agents.
 - [**kotlin-footguns**](https://github.com/maxrave-dev/kotlin-footguns) - (2.5k ⭐) - Agent skills and a change scanner for common Kotlin, Compose Multiplatform, and desktop JVM pitfalls drawn from a production music app.
@@ -379,6 +381,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**ELI5**](https://github.com/DreambigOu/ELI5) - (2.0k ⭐) - Claude Code skill that explains anything to different audiences with the right tone, vocabulary, and analogies.
 - [**native-feel-skill**](https://github.com/yetone/native-feel-skill) - (2.0k ⭐) - An Agent Skill for designing cross-platform desktop apps that feel native — distilled from Raycast's 2.0 deep-dive and reverse engineering of Raycast Beta.app.
 - [**trader-skill**](https://github.com/Jakeschincariol/trader-skill) - (2.0k ⭐) - Claude skills for tracking investor activity and market news, sizing positions, and reviewing orders before submission.
+- [**papercraft**](https://github.com/xikhar/papercraft) - (2.0k ⭐) - Agent skill for creating pop-up papercraft games, web pages, and animations with Three.js scenes, folded cardstock shapes, and hinged motion.
 - [**OpenOSINT**](https://github.com/OpenOSINT/OpenOSINT) - (1.9k ⭐) - Public-source research toolkit for AI agents with a skill, MCP server, and CLI. Findings include references to the tool calls that produced them.
 - [**investorskills**](https://github.com/questflowai/investorskills) - (1.9k ⭐) - A library of structured investing frameworks drawn from durable investor decision patterns, built for study and use by AI finance agents.
 - [**opc-skills**](https://github.com/ReScienceLab/opc-skills) - (1.9k ⭐) - Agent Skills for solopreneur workflows, including AI tooling, SEO, GEO, and operations tasks.
@@ -386,6 +389,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**sell-sessions-skill**](https://github.com/cookiy-ai/sell-sessions-skill) - (1.9k ⭐) - Skill and local uploader for selecting Claude Code and Codex sessions to license through Cookiy, with local secret and personal-data scrubbing before upload.
 - [**BAMA**](https://github.com/daveebbelaar/bama) - (1.9k ⭐) - Skill pack for designing, building, and testing native macOS apps with Swift and SwiftUI.
 - [**motion-skills**](https://github.com/iart-ai/motion-skills) - (1.9k ⭐) - Agent skill packs for motion graphics and video, including kinetic typography, animated charts, explainers, and short-form clips.
+- [**motionmaxxing**](https://github.com/Tejashmakwana/motionmaxxing) - (1.9k ⭐) - Motion design skill for coding agents with guidance on typography and animation, plus scripts to check rendered frames and sync cuts to narration.
+- [**rederive**](https://github.com/EricJujianZou/rederive) - (1.9k ⭐) - Claude Code skill that maps a repository and asks guided questions about how you would build it so you can explain the design decisions yourself.
 - [**ai-legal-claude**](https://github.com/zubair-trabzada/ai-legal-claude) - (1.8k ⭐) - AI legal assistant skill for contract review, legal research, and compliance workflows.
 - [**context-engineering-kit**](https://github.com/NeoLabHQ/context-engineering-kit) - (1.8k ⭐) - Hand-crafted Claude Code skills for improving agent output quality, with compatibility across OpenCode, Cursor, Gemini CLI, and related tools.
 - [**claude-skill-aso-appstore-screenshots**](https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots) - (1.8k ⭐) - Claude skill for planning and producing App Store screenshot sets for ASO.
@@ -525,6 +530,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-skills**](https://github.com/whawkinsiv/claude-code-skills) - (265 ⭐) - Complete software development lifecycle skills optimized for non-technical founders building SaaS applications with AI tools (Lovable, Replit, Claude Code).
 - [**skill-diet**](https://github.com/nicobailon/skill-diet) - (260 ⭐) - Skill for reducing instruction bloat, checking tool accuracy, and comparing task results before and after a skill rewrite.
 - [**Apple-Hig-Designer**](https://github.com/axiaoge2/Apple-Hig-Designer) - (233 ⭐) - A Claude Code Skill for designing professional interfaces following Apple Human Interface Guidelines.
+- [**Uberdesigner Studio**](https://github.com/bogdan239/uberdesigner-studio) - (174 ⭐) - Claude Code skill that opens a local visual editor for selecting page elements, editing text and styles, and saving changes to the site's source files.
 - [**claude-code-voice-skill**](https://github.com/abracadabra50/claude-code-voice-skill) - (173 ⭐) - Skill to talk to Claude about your projects over the phone.
 - [**nano-image-generator-skill**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - A Claude Code skill for generating images using Gemini 3 Pro Preview (Nano Banana Pro).
 - [**solid-skills**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture.
@@ -612,6 +618,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**manifest**](https://github.com/mnfst/manifest) - (7.6k ⭐) - Connects agents and coding harnesses with different model providers through one manifest.
 - [**skills-manager**](https://github.com/xingkongliang/skills-manager) - (7.6k ⭐) - A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding tools.
 - [**claude-token-efficient**](https://github.com/drona23/claude-token-efficient) - (6.2k ⭐) - One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes.
+- [**agent-device**](https://github.com/callstack/agent-device) - (5.6k ⭐) - CLI, MCP server, and Node.js API for coding agents to inspect and test running apps on devices, simulators, and the web.
 - [**obsidian-mind**](https://github.com/breferrari/obsidian-mind) - (5.5k ⭐) - Self-organizing Obsidian vault that gives Claude Code, Codex CLI, and Gemini CLI persistent memory.
 - [**earshot**](https://github.com/Leonxlnx/earshot) - (5.2k ⭐) - Local audio analysis and synthesis toolkit for coding agents, available as a CLI, Python API, and MCP server for sound descriptions, matching, and video audio review.
 - [**peon-ping**](https://github.com/PeonPing/peon-ping) - (5.1k ⭐) - Game-character voice alerts and visual notifications when Claude Code and other coding agents finish tasks or need attention.
@@ -622,8 +629,9 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**agent-memory**](https://github.com/tigerless-labs/agent-memory) - (4.3k ⭐) - Local memory runtime for Claude Code and Codex with a shared Markdown store, ranked retrieval, and scheduled memory consolidation.
 - [**Agentic Resource Registry**](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry) - (4.3k ⭐) - Self-hosted registry for sharing and discovering skills, agent files, and MCP resources across teams, with usage insights. Formerly Observal.
 - [**Continuous-Claude-v2**](https://github.com/parcadei/Continuous-Claude-v2) - (4.0k ⭐) - Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.
+- [**OpenGame**](https://github.com/nexu-io/opengame) - (4.0k ⭐) - Game development toolkit with a local studio, editable templates, and MCP tools for building and playtesting games with Claude Code and other coding agents.
 - [**claude-code-spec-workflow**](https://github.com/Pimzino/claude-code-spec-workflow) - (3.9k ⭐) - Automated Kiro-style Spec workflow for Claude Code. Transform feature ideas into complete implementations through Requirements → Design → Tasks → Implementation.
-- [**Beacon**](https://github.com/Asymptote-Labs/agent-beacon) - (3.6k ⭐) - Shared memory layer for coding agents that captures session history and preserves workflows, corrections, and debugging knowledge across Claude Code, Codex, Cursor, and other tools.
+- [**Beacon**](https://github.com/Asymptote-Labs/agent-beacon) - (3.6k ⭐) - Shared memory layer that records sessions across Claude Code, Codex, and other coding agents. It preserves workflows, corrections, and debugging notes for later sessions.
 - [**skillshare**](https://github.com/runkids/skillshare) - (3.2k ⭐) - Sync skills across all AI CLI tools with one command and simplify team sharing.
 - [**crystal**](https://github.com/stravu/crystal) - (3.1k ⭐) - Run multiple Claude Code AI sessions in parallel git worktrees.
 - [**CCPlugins**](https://github.com/brennercruvinel/CCPlugins) - (2.8k ⭐) - Claude Code Plugins that actually save time. Built by a dev tired of typing please act like a senior engineer in every conversation.
@@ -869,6 +877,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-usage-bar**](https://github.com/leeguooooo/claude-code-usage-bar) - (394 ⭐) - Real‑time statusline for Claude Code: token usage, remaining budget, burn rate, and depletion time.
 - [**agent-standup**](https://github.com/Atoll92/agent-standup) - (382 ⭐) - Local animated view of Claude Code, Codex, and Mistral Vibe sessions that shows which agents are working, waiting, or need input.
 - [**agentplay**](https://github.com/Entelligence-AI/agentplay) - (371 ⭐) - Replays coding-agent sessions on a map and timeline so you can follow each step of a run.
+- [**Agent Theater**](https://github.com/tarqmamdouh/agent-theater) - (317 ⭐) - Local pixel-art dashboard that reads Claude Code session logs to show agents, workflow stages, and run progress live. It can also export time-lapses of past runs.
 - [**claude-code-monitor**](https://github.com/onikan27/claude-code-monitor) - (315 ⭐) - Real-time dashboard for monitoring multiple Claude Code sessions from a CLI and mobile web UI on macOS.
 - [**claude-pulse**](https://github.com/nikitadoudikov/claude-pulse) - (247 ⭐) - Live Claude Code dashboard for token use, context health, tool calls, session recovery, and mobile approvals.
 - [**opensync**](https://github.com/LKbaba/Claude-code-ChatInWindows) - (226 ⭐) - Dashboards for OpenCode, Claude Code, Codex, Factory Droid and more.
@@ -889,6 +898,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-requirements-builder**](https://github.com/rizethereum/claude-code-requirements-builder) - (1.8k ⭐) - A tool for building Claude Code requirements.
 - [**Claude-Code-Development-Kit**](https://github.com/peterkrueck/Claude-Code-Development-Kit) - (1.4k ⭐) - A personal Claude Code Development Kit.
 - [**dotai**](https://github.com/udecode/dotai) - (1.2k ⭐) - The ultimate AI development stack, including Claude Code, Task Master, and Curso.
+- [**Skills over MCP**](https://github.com/modelcontextprotocol/ext-skills) - (847 ⭐) - Official beta specification and schemas for discovering and retrieving Agent Skills through Model Context Protocol resources.
 - [**framefields**](https://github.com/gatewai-dev/framefields) - (525 ⭐) - TypeScript toolkit for agent-authored video, motion graphics, compositing, and 3D scenes, with native WebGPU rendering and video export.
 - [**claude-code-sdk-ts**](https://github.com/instantlyeasy/claude-code-sdk-ts) - (208 ⭐) - Configure models, enable tools, stream events, then fetch text, JSON, run details or token stats in one call via .asText() or .allowTools('Read', 'Write').
 - [**claude-code-typescript-hooks**](https://github.com/bartolli/claude-code-typescript-hooks) - (180 ⭐) - Fast, intelligent quality checks for different project types.
@@ -935,6 +945,10 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 ---
 
 ## Changelog
+
+November 30, 2026
+
+- Added 10 resources across Agents & Orchestration, Agent Skills, Tools & Utilities, Usage & Observability, and SDKs & Development Kits. Updated the Beacon description.
 
 November 24, 2026
 
