@@ -893,6 +893,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-sdk-ts**](https://github.com/instantlyeasy/claude-code-sdk-ts) - (208 ⭐) - Configure models, enable tools, stream events, then fetch text, JSON, run details or token stats in one call via .asText() or .allowTools('Read', 'Write').
 - [**claude-code-typescript-hooks**](https://github.com/bartolli/claude-code-typescript-hooks) - (180 ⭐) - Fast, intelligent quality checks for different project types.
 - [**claude-code-api-rs**](https://github.com/ZhangHanDong/claude-code-api-rs) - (178 ⭐) - A high-performance Rust implementation of an OpenAI-compatible API gateway for Claude Code CLI.
+- [**firmable-api-gtm-starter-kit**](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 Python and TypeScript recipes for B2B prospecting and account research on the Firmable API, in plan mode by default.
 
 ---
 
