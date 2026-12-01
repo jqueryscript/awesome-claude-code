@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**cc-mods**](https://github.com/wphillippay-sys/claude-code-mods) - Four Claude Code plugins: bouncer blocks tool calls that break your rules, burnrate tracks session cost against a budget, dispatch routes simple prompts to a Haiku subagent, and nutshell adds a TL;DR to long replies.
 
 ---
 
