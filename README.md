@@ -888,6 +888,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**pyccsl**](https://github.com/wolfdenpublishing/pyccsl) - (83 ⭐) - Python Claude Code Status Line (PyCCSL, pronounced "pixel").
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
+- [**Agent Warden**](https://github.com/mockleaf/agent-warden) - Local-first desktop flight recorder, token cost radar across 30+ AI coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini, Qwen), and `PreToolUse` firewall for destructive commands, credential reads, and tool loops.
 
 ---
 
