@@ -923,6 +923,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-mcpinstall**](https://github.com/undeadpickle/claude-code-mcpinstall) - (234 ⭐) - Easy guide to installing Claude Code MCPs globally on your machine.
 - [**claude-code-system-prompt**](https://github.com/matthew-lim-matthew-lim/claude-code-system-prompt) - (154 ⭐) - Claude Code's system prompt.
 - [**claudecode-best-practices**](https://github.com/rosmur/claudecode-best-practices) - (86 ⭐) - A collection of best practices and procedures for using Claude Code.
+- [**One Brain, Many Agents**](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html) - A practitioner write-up on giving Claude Code and Codex one shared, reviewed memory through a single MCP server, with measured results and failures.
 
 ---
 
