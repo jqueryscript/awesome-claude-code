@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**theseoagent-mcp**](https://github.com/jeremy665/theseoagent-mcp) - Open-source MCP server and Claude Code SEO skill for technical site crawls, AI search readiness audits, and automated CMS publishing.
 
 ## 💻 IDE & Editor Integrations
 
