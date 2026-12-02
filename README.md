@@ -889,6 +889,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
 
+- [**agent-context-audit**](https://github.com/tolga571/agent-context-audit) - Zero-dependency MIT CLI and client-side web tool measuring \CLAUDE.md\, \.cursorrules\, and \.mcp.json\ idle per-turn token overhead.
+
 ---
 
 ## 🧩 SDKs & Development Kits
