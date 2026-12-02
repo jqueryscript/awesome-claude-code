@@ -608,6 +608,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**SuperClaude**](https://github.com/NomenAK/SuperClaude) - (23.9k ⭐) - A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.
 - [**SuperClaude_Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) - (23.9k ⭐) - A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.
 - [**claude-obsidian**](https://github.com/AgriciDaniel/claude-obsidian) - (16.6k ⭐) - Claude + Obsidian knowledge companion. A running notetaker that builds and maintains a persistent, compounding wiki vault.
+- [**Soloknuckle**](https://github.com/z99wE/soloknuckle) - (0 ⭐) - Open-source local CLI and MCP server for AI-assisted development hygiene. Scans for secrets, intercepts destructive commands, and runs quality/test gates before code ships. Node.js 20+, no API key.
 - [**camofox-browser**](https://github.com/jo-inc/camofox-browser) - (12.4k ⭐) - Headless browser for agent-driven web automation, with anti-detection features and Playwright-style integration.
 - [**Trail-Code**](https://github.com/trailhq/Trail-Code) - (11.3k ⭐) - Codebase context tool that maps functions and call relationships and saves team decisions and lessons for Claude Code and other coding agents.
 - [**Graft**](https://github.com/trailhq/Graft) - (11.3k ⭐) - Codebase-aware context and code graph tool for Claude Code, Cursor, Codex, Gemini, and other coding agents.
