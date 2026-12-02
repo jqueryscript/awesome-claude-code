@@ -756,6 +756,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code.el**](https://github.com/stevemolitor/claude-code.el) - (749 ⭐) - Claude Code Emacs integration.
 - [**Claude-Autopilot**](https://github.com/benbasha/Claude-Autopilot) - (249 ⭐) - VS Code/Cursor extension for automating Claude Code tasks with intelligent queuing, batch processing, and auto-resume.
 - [**n8n-nodes-claudecode**](https://github.com/holt-web-ai/n8n-nodes-claudecode) - (99 ⭐) - Bring the power of Claude Code directly into your n8n automation workflows!
+- [**CresoEdit**](https://github.com/cresohq/cresoedit) - (2 ⭐) - Native macOS code editor with Claude Code chat via ACP and support for attaching files and selections.
 
 ---
 
