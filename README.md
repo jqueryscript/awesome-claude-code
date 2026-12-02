@@ -791,6 +791,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude-code-ChatInWindows**](https://github.com/LKbaba/Claude-code-ChatInWindows) - (226 ⭐) - A Native UI for Windows That Makes Claude Code Instantly Better!
 - [**claude-code-costs**](https://github.com/philipp-spiess/claude-code-costs) - (204 ⭐) - Analyze your Claude Code conversation costs with interactive visualizations.
 - [**claude-quest**](https://github.com/Michaelliv/claude-quest) - (202 ⭐) - An RPG-style viewer that shows Claude Code sessions with pixel-art reactions to tool use.
+- [**BrowserCode**](https://github.com/leaningtech/browsercode) - (179 ⭐) - Free in-browser development environment that runs Claude Code, Codex, and Pi entirely inside a browser tab, with no install or account.
 - [**Claudiatron**](https://github.com/Haleclipse/Claudiatron) - (159 ⭐) - A Powerful Claude Code GUI Desktop Application.
 - [**Claude-Code-Web-GUI**](https://github.com/binggg/Claude-Code-Web-GUI) - (71 ⭐) - Browse, view and share your Claude Code sessions - runs entirely in browser, no server required!
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
@@ -900,6 +901,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**dotai**](https://github.com/udecode/dotai) - (1.2k ⭐) - The ultimate AI development stack, including Claude Code, Task Master, and Curso.
 - [**Skills over MCP**](https://github.com/modelcontextprotocol/ext-skills) - (847 ⭐) - Official beta specification and schemas for discovering and retrieving Agent Skills through Model Context Protocol resources.
 - [**framefields**](https://github.com/gatewai-dev/framefields) - (525 ⭐) - TypeScript toolkit for agent-authored video, motion graphics, compositing, and 3D scenes, with native WebGPU rendering and video export.
+- [**BrowserPod**](https://github.com/leaningtech/browserpod-meta) - (281 ⭐) - SDK for running Claude Code and other agent CLIs on a WebAssembly-native, Linux-like kernel inside the user's browser tab.
 - [**claude-code-sdk-ts**](https://github.com/instantlyeasy/claude-code-sdk-ts) - (208 ⭐) - Configure models, enable tools, stream events, then fetch text, JSON, run details or token stats in one call via .asText() or .allowTools('Read', 'Write').
 - [**claude-code-typescript-hooks**](https://github.com/bartolli/claude-code-typescript-hooks) - (180 ⭐) - Fast, intelligent quality checks for different project types.
 - [**claude-code-api-rs**](https://github.com/ZhangHanDong/claude-code-api-rs) - (178 ⭐) - A high-performance Rust implementation of an OpenAI-compatible API gateway for Claude Code CLI.
