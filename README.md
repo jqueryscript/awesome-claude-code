@@ -794,6 +794,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claudiatron**](https://github.com/Haleclipse/Claudiatron) - (159 ⭐) - A Powerful Claude Code GUI Desktop Application.
 - [**Claude-Code-Web-GUI**](https://github.com/binggg/Claude-Code-Web-GUI) - (71 ⭐) - Browse, view and share your Claude Code sessions - runs entirely in browser, no server required!
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
+- [**caprock**](https://github.com/dspv/caprock) - (56 ⭐) - Free, open-source desktop app for Claude Code, Codex, OpenCode and Gemini CLI: agents in tabs and split panes, cost per repository, plan limits and searchable session history, all local.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
 
 ---
