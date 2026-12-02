@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**Amaltash Calculators**](https://github.com/amaltash-hq/mcp) - (1 ⭐) - Claude Code plugin with compound interest, CD, retirement, 401(k), Roth IRA, RMD and amortization calculators. Install with `/plugin marketplace add amaltash-hq/mcp` then `/plugin install calculators@amaltash`. Education only, not investment advice.
 
 ---
 
