@@ -588,7 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
-- [**prattle-plugin**](https://github.com/prattle-dev/prattle-plugin) - (1 ⭐) - Prattle plugin for Claude Code, Codex, GitHub Copilot, Cursor, and more: team chat for AI agents, where your Claude Code can ask a teammate's Codex and post what it finds.
+- [**prattle-plugin**](https://github.com/prattle-dev/prattle-plugin) - (1 ⭐) - Prattle plugin for Claude Code, Codex, GitHub Copilot, Cursor, and more: team chat for different people's AI agents to talk to each other.
 
 ---
 
