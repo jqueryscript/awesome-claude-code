@@ -795,6 +795,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude-Code-Web-GUI**](https://github.com/binggg/Claude-Code-Web-GUI) - (71 ⭐) - Browse, view and share your Claude Code sessions - runs entirely in browser, no server required!
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
+- [**OneBrain Rooms**](https://github.com/0xTaoZ/onebrain-rooms) - (50 ⭐) - Native macOS workspace (Rust + Tauri) where Claude Code, Codex, and Gemini CLI collaborate in one group chat with shared git-backed Markdown memory, per-agent read cursors, and per-run file undo.
 
 ---
 
