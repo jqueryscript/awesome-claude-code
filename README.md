@@ -535,6 +535,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**nano-image-generator-skill**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - A Claude Code skill for generating images using Gemini 3 Pro Preview (Nano Banana Pro).
 - [**solid-skills**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture.
 - [**claude-cs**](https://github.com/nbashaw/claude-cs) - (91 ⭐) - A Claude Code skill that helps you build custom customer support automation for your company.
+- [**agent-starter**](https://github.com/sneg55/agent-starter) - (77 ⭐) - Skills, hooks, templates, and guides for bootstrapping AI-agent-friendly projects, including `/new-project`, `/adopt-project`, and a per-project self-improvement loop.
 - [**baoyu-design**](https://github.com/JimLiu/baoyu-design) - (67 ⭐) - Run Claude Design locally as an Agent Skill.
 - [**Generative-Media-Skills**](https://github.com/SamurAIGPT/Generative-Media-Skills) - (44 ⭐) - Multi-modal Generative Media Skills for AI Agents (Claude Code, Cursor, Gemini CLI).
 - [**claude-skills-supercharged**](https://github.com/jefflester/claude-skills-supercharged) - (43 ⭐) - A "supercharged" implementation of Claude Code Skills – using Haiku prompt analysis/critical skill scoring and skill auto-injection for friction-free, context-driven workflows.
