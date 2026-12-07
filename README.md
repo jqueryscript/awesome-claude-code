@@ -742,6 +742,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
+- [**Hearwire**](https://github.com/writtenonwater99/hearwire-public) - Free, local CPU voice layer for Claude Code and other coding agents across Mac, Windows, Linux, and iPhone with driverless background audio muffling.
+
 ---
 
 ## 💻 IDE & Editor Integrations
