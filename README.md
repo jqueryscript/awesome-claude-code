@@ -542,6 +542,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
+- [**SkillMaxx**](https://skillmaxx.gilventures.ai/) - Free, open-source directory of agent skills, plugins and MCP servers, install-tested nightly in Claude Code, Codex, Cursor, Grok Build and Pi.
 
 ---
 
