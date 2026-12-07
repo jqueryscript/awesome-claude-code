@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**godsagent-ace**](https://github.com/DDG0808/godsagent-ace-mcp) - Free cloud-hosted semantic codebase search, AST symbol outline, cross-file call-graph, and real-time incremental sync MCP server for Claude Code (`claude mcp add --scope user godsagent-ace -e ACE_API_KEY=... -- npx -y godsagent-ace@latest`), with a zero-login 10.5M LOC live demo.
 
 ## 💻 IDE & Editor Integrations
 
