@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**browser-use-permission-layer**](https://github.com/49Agents/browser-use-permission-layer) - Guardrail for browser-driving agents: lets safe steps run and asks a person before steps that pay, send, delete, upload or accept terms. Works with Claude Code hooks and MCP.
 
 ## 💻 IDE & Editor Integrations
 
