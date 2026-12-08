@@ -151,7 +151,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**add-skill**](https://github.com/vercel-labs/add-skill) - (40.0k ⭐) - Install agent skills onto your coding agents from any git repository.
 - [**book-to-skill**](https://github.com/virgiliojr94/book-to-skill) - (38.5k ⭐) - Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
 - [**Anthropic-Cybersecurity-Skills**](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - (36.4k ⭐) - 753+ structured cybersecurity skills for AI agents.
-- [**agent-skills**](https://github.com/vercel-labs/agent-skills) - (34.5k ⭐) - A collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities.
+- [**age
+- [**Mint Three.js Skills**](https://github.com/mintdotgg/mint-threejs-skills) - (128 ⭐) - MIT-licensed Agent Skills for building, inspecting, and debugging browser-based Three.js apps, GLB viewers, and 3D asset workflows with Mint MCP.nt-skills**](https://github.com/vercel-labs/agent-skills) - (34.5k ⭐) - A collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities.
 - [**frontend-slides**](https://github.com/zarazhangrui/frontend-slides) - (32.6k ⭐) - A Claude Code skill for creating stunning, animation-rich HTML presentations.
 - [**claude-seo**](https://github.com/AgriciDaniel/claude-seo) - (30.8k ⭐) - Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type.
 - [**claude-skills**](https://github.com/alirezarezvani/claude-skills) - (30.1k ⭐) - A Collection of Skills for Claude Code and Claude AI for real-world Usage.
