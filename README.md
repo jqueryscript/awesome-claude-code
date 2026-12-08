@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**imba-agent**](https://github.com/IMBAwallet/agent-mcp) - Official MIT Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`), Agent Skill, and MCP server for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
 
 ---
 
