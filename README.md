@@ -741,6 +741,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**ccthread**](https://github.com/jakemarsh/ccthread) (0 ⭐) - Read, search, and have Claude summarize your Claude Code conversation logs from the CLI.
 
 ---
 
