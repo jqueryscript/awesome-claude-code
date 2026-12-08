@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**social-media-skills**](https://github.com/Virlo-AI/social-media-skills) - (6 ⭐) - Claude Code plugin and 17 Agent Skills for TikTok, Instagram Reels, and YouTube Shorts research: niche breakouts, trend radar, hook banks, sound scouting, creator teardowns, scripts, and Meta Ad Library watch.
 
 ---
 
