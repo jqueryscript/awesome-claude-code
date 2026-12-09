@@ -471,6 +471,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**next-skills**](https://github.com/vercel-labs/next-skills) - (992 ⭐) - Agent skills for common Next.js workflows.
 - [**claude-skill-homeassistant**](https://github.com/komal-SkyNET/claude-skill-homeassistant) - (987 ⭐) - Claude Code skill to supercharge and manage all Home Assistant workflows.
 - [**dashboard-design-skill**](https://github.com/abdiraimov-otabek/dashboard-design-skill) - (975 ⭐) - Dashboard design skill for web and SwiftUI interfaces, with guidance for KPI cards, charts, filters, responsive layouts, and screenshot QA.
+- [**genjutsu**](https://github.com/AThevon/genjutsu) - (975 ⭐) - Creative coding skills for motion, micro-interactions and design systems on Web, Jetpack Compose and SwiftUI, plus whole websites built with subagents.
 - [**self-learning-skills**](https://github.com/Kulaxyz/self-learning-skills) - (974 ⭐) - Self-learning skill pack that helps coding agents capture lessons from past work and reuse them in later sessions.
 - [**STE80 Humanizer**](https://github.com/Dodaios/ste80-humanizer) - (950 ⭐) - Editing skill that removes common AI writing patterns and applies selected Simplified Technical English rules.
 - [**Claude Animation Skills**](https://github.com/artemnovitckii/claude-animation-skills) - (938 ⭐) - Six Claude Code skills for animated explainers, stick figures, line art, map routes, exploded views, and line graphs, with local rendering and review sheets.
