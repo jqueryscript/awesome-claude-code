@@ -891,6 +891,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ---
 
+- [**zai-quota-statusline**](https://github.com/moriarthur/zai-quota-statusline) - (0 ⭐) - Real-time Z.AI / GLM Coding Plan quota in the Claude Code status line: 5h/7d windows with time-to-reset, context left, and session cost. Event-driven hooks, no polling.
+
 ## 🧩 SDKs & Development Kits
 
 - [**Exact**](https://github.com/expo/exact) - (4.7k ⭐) - Cross-platform app framework with tools for coding agents to build, inspect, and test apps on web, macOS, iOS, and Linux.
