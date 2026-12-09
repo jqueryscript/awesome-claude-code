@@ -833,6 +833,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude_code-gemini-mcp**](https://github.com/RaiAnsar/claude_code-gemini-mcp) - (250 ⭐) - Connect Claude Code with Google's Gemini AI for powerful AI collaboration.
 - [**claude-gemini-mcp-slim**](https://github.com/cmdaltctr/claude-gemini-mcp-slim) - (233 ⭐) - A lightweight integration that brings Google's Gemini AI capabilities to Claude Code through MCP (Model Context Protocol).
 - [**claude-historian**](https://github.com/Vvkmnn/claude-historian) - (180 ⭐) - An MCP server for Claude Code conversation history.
+- [**AI Relay**](https://github.com/MoyuFamily/ai-relay) - (131 ⭐) - Lightweight personal multi-relay AI API gateway (OpenAI, Claude `/v1/messages`, and Gemini `/v1beta`) for Claude Code, Codex, and Antigravity with Tier failover, 429 cooldown, balance probing, 1-click Cloudflare/Vercel/Docker deploy, and zero-pollution local CLI.
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
