@@ -788,6 +788,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cui**](https://github.com/BMPixel/cui) - (1.1k ⭐) - A web UI for Claude Code agents.
 - [**Harp**](https://github.com/dominikmartn/harp) - (718 ⭐) - Unofficial Warp terminal fork with a sidebar for Claude Code and Codex sessions, agent status indicators, tab groups, and usage-limit displays.
 - [**claude-run**](https://github.com/kamranahmedse/claude-run) - (677 ⭐) - A beautiful web UI for browsing Claude Code conversation history.
+- [**Trina AX**](https://github.com/trina-app/trina-ax) - (520 ⭐) - Self-hosted web workspace that runs Claude Code and Codex for a whole team, with shared files, team skills and per-person folder permissions.
 - [**Claude-code-ChatInWindows**](https://github.com/LKbaba/Claude-code-ChatInWindows) - (226 ⭐) - A Native UI for Windows That Makes Claude Code Instantly Better!
 - [**claude-code-costs**](https://github.com/philipp-spiess/claude-code-costs) - (204 ⭐) - Analyze your Claude Code conversation costs with interactive visualizations.
 - [**claude-quest**](https://github.com/Michaelliv/claude-quest) - (202 ⭐) - An RPG-style viewer that shows Claude Code sessions with pixel-art reactions to tool use.
