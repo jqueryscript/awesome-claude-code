@@ -609,6 +609,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**SuperClaude_Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) - (23.9k ⭐) - A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.
 - [**claude-obsidian**](https://github.com/AgriciDaniel/claude-obsidian) - (16.6k ⭐) - Claude + Obsidian knowledge companion. A running notetaker that builds and maintains a persistent, compounding wiki vault.
 - [**camofox-browser**](https://github.com/jo-inc/camofox-browser) - (12.4k ⭐) - Headless browser for agent-driven web automation, with anti-detection features and Playwright-style integration.
+- [**oleg-x402-tools**](https://x402.fored.id) - Remote MCP & x402 v2 verification and developer utility gateway exposing 338 pay-per-call routes and 671 MCP tools settled via Base USDC.
 - [**Trail-Code**](https://github.com/trailhq/Trail-Code) - (11.3k ⭐) - Codebase context tool that maps functions and call relationships and saves team decisions and lessons for Claude Code and other coding agents.
 - [**Graft**](https://github.com/trailhq/Graft) - (11.3k ⭐) - Codebase-aware context and code graph tool for Claude Code, Cursor, Codex, Gemini, and other coding agents.
 - [**Graft**](https://github.com/NanoNets/Graft) - (11.3k ⭐) - Codebase-aware developer tool for Claude Code, Cursor, Codex, Gemini, and other coding agents.
