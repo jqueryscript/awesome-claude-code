@@ -634,6 +634,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Beacon**](https://github.com/Asymptote-Labs/agent-beacon) - (3.6k ⭐) - Shared memory layer that records sessions across Claude Code, Codex, and other coding agents. It preserves workflows, corrections, and debugging notes for later sessions.
 - [**skillshare**](https://github.com/runkids/skillshare) - (3.2k ⭐) - Sync skills across all AI CLI tools with one command and simplify team sharing.
 - [**crystal**](https://github.com/stravu/crystal) - (3.1k ⭐) - Run multiple Claude Code AI sessions in parallel git worktrees.
+- [**cocoindex-code**](https://github.com/cocoindex-io/cocoindex-code) - (3.0k ⭐) - AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; `ccc` CLI, agent skill, Claude Code plugin and stdio MCP server.
 - [**CCPlugins**](https://github.com/brennercruvinel/CCPlugins) - (2.8k ⭐) - Claude Code Plugins that actually save time. Built by a dev tired of typing please act like a senior engineer in every conversation.
 - [**skill-scanner**](https://github.com/cisco-ai-defense/skill-scanner) - (2.7k ⭐) - Security Scanner for Agent Skills.
 - [**commands**](https://github.com/wshobson/commands) - (2.6k ⭐) - A collection of production-ready slash commands for Claude Code.
