@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**EOS**](https://github.com/yasinkilinc/eos-agent) - (0 ⭐) - Claude Code plugin for project memory and code intelligence in pure Python stdlib: Markdown notes that go stale when a cited file changes, a session ledger, and a symbol index with impact graph, with no LLM calls or server.
 
 ---
 
