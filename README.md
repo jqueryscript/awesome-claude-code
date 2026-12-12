@@ -744,6 +744,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ---
 
+- [**ClawGuard**](https://github.com/ApatheticMioz/clawguard) - (0.0k ?) - Zero-dependency security scanner for Claude Code and other agent harnesses: audits hooks, MCP server definitions, permissions, and SKILL.md files on disk; 19 rules mapped to 2026 incidents, CI drift gating, SARIF output.
+
 ## 💻 IDE & Editor Integrations
 
 - [**CC GUI**](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) - (7.7k ⭐) - IntelliJ IDEA plugin with a visual interface for Claude Code, OpenAI Codex, and other AI coding CLIs.
