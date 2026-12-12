@@ -542,6 +542,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
+- [**mcp-ledger-blitz & Awesome MCP/Skills**](https://github.com/FlicLabs/awesome-mcp-and-skills) - Open MIT-licensed MCP & Agent Skills ledger paired with an installable skill (`npx skills add FlicLabs/awesome-mcp-and-skills --skill mcp-ledger-blitz`) and `preflight_audit.py` CLI to audit manifests and distribute projects across 158 verified GitHub ledgers and 55 open-web directories.
 
 ---
 
