@@ -590,6 +590,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
 
 ---
+- [**imagera**](https://github.com/alexadams6ix/imagera-skills) - (new) - Claude Code plugin that adds the Imagera MCP server (image, video, voice and music generation) plus 37 media skills; costs are quoted before each run.
 
 ## 🛠️ Tools & Utilities
 
