@@ -796,6 +796,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
 
+- [**Valo**](https://getvalo.dev) - Workspace for AI with a live project map and file-specific guidance for Claude Code. Choose which tools and skills each chat sees. Also runs Codex and local models. Closed source with a free plan.
+
 ---
 
 ## 🏗️ Infrastructure & Proxies
