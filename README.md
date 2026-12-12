@@ -888,6 +888,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**pyccsl**](https://github.com/wolfdenpublishing/pyccsl) - (83 ⭐) - Python Claude Code Status Line (PyCCSL, pronounced "pixel").
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
+- [**claude-code-vernier**](https://github.com/admin-aicapitalist/claude-code-vernier) - (1 ⭐) - Forecasts what a Claude Code subagent will cost before it starts and asks first when it would push your five-hour or weekly window past a threshold; status line with plan usage.
 
 ---
 
