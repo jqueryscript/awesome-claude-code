@@ -890,6 +890,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
 
 ---
+- [**UNBURN**](https://github.com/ArturInspector/unburn) - Cross-platform (~15 MB Go) local AI quota monitor for Claude Code/Max 5h & 7d limits, Codex CLI, and Antigravity with native Linux/macOS/Windows tray popovers and local `/v1` router.
 
 ## 🧩 SDKs & Development Kits
 
