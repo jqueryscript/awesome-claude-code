@@ -799,6 +799,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 ---
 
 ## 🏗️ Infrastructure & Proxies
+- [**MeetJSON**](https://github.com/ouzbhdr/meetjson) - Drop-in Claude Code BaseURL proxy (`ANTHROPIC_BASE_URL="https://api.meetjson.com"`) and Edge MCP server (~0.04ms) that cuts context token costs by 60-99% via AST code skeletons, JSON pruning, and broken tool-call stream healing.
 
 - [**OmniRoute**](https://github.com/cheaper-inference/OmniRoute) - (90.0k ⭐) - AI gateway that gives Claude Code and other coding agents one endpoint for multiple model providers, with quota-aware routing and automatic failover.
 - [**CLIProxyAPI**](https://github.com/router-for-me/CLIProxyAPI) - (59.0k ⭐) - API service that wraps Antigravity, Codex, Claude Code, and Grok Build behind OpenAI-, Gemini-, Claude-, and Codex-compatible endpoints.
