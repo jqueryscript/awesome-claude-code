@@ -836,6 +836,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
+- [**Holosol SuperRPC & FTL**](https://github.com/staccDOTsol/holosol-adapters) - Zero-API-key Streamable HTTP MCP gateway (`holosol.xyz/mcp`, `ftl.holosol.xyz/mcp`) giving Claude Code and AI agents multi-chain Solana + 13 EVM JSON-RPC and 78 Solana DeFi composer tools paid per call via x402 USDC.
 
 ---
 
