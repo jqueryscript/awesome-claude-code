@@ -843,6 +843,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 - [**CodexBar**](https://github.com/steipete/CodexBar) - (23.2k ⭐) - Show usage stats for OpenAI Codex and Claude Code, without having to login.
 - [**ccusage**](https://github.com/ryoppippi/ccusage) - (19.5k ⭐) - A CLI tool for analyzing Claude Code usage from local JSONL files.
+- [**agenttab**](https://github.com/vitungq/agenttab) - (new) - Claude Code plugin that adds an itemized receipt of agent spend (cost, tokens, model mix, cache hits) to every pull request, and reports cost per merged PR from those receipts.
 - [**ccstatusline**](https://github.com/sirmalloc/ccstatusline) - (13.6k ⭐) - A customizable status line formatter for Claude Code CLI that displays model info, git branch, token usage, and other metrics in your terminal.
 - [**codeburn**](https://github.com/getagentseal/codeburn) - (11.9k ⭐) - See where your AI coding tokens go. Interactive TUI dashboard for Claude Code, Codex, and Cursor cost observability.
 - [**codeburn**](https://github.com/AgentSeal/codeburn) - (11.9k ⭐) - See where your AI coding tokens go. Interactive TUI dashboard for Claude Code, Codex, and Cursor cost observability.
