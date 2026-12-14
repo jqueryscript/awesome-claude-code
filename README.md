@@ -542,6 +542,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
+- [**bankbridge-skills**](https://github.com/bankbridge-money/bankbridge-skills): 19 read-only personal-finance slash commands for Claude Code — balances, monthly cashflow, subscriptions audit, tax prep, budget draft, fraud check, portfolio health. Reads real bank accounts.
 
 ---
 
@@ -588,6 +589,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**bankbridge**](https://github.com/bankbridge-money/bankbridge-plugin): Claude Code plugin for read-only bank access. 19 slash commands wrapping a hosted MCP server. No financial data cached. [bankbridge.money](https://bankbridge.money)
 
 ---
 
