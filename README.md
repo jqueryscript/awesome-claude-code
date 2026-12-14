@@ -741,6 +741,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**QuorumProof MCP**](https://quorumproof.com/docs/) - Free read-only remote Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`) and MIT offline verifier CLI for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC audits, C# vs SQL Server rounding checks, and AWS RDS Extended Support calculators.
 
 ---
 
