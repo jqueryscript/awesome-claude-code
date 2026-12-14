@@ -545,6 +545,10 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ---
 
+- [**oncall-skills**](https://github.com/aniketatgithub/oncall-skills) - Production-engineering judgment for AI coding agents: change-safety checks, alert triage, rollback calls, and postmortems, each with a deterministic executable check and published evals.
+
+---
+
 ## 🔌 Claude Plugins
 
 - [**ponytail**](https://github.com/DietrichGebert/ponytail) - (194.6k ⭐) - Makes your AI agent think like the laziest senior dev in the room.
