@@ -787,6 +787,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**KIKUmap**](https://github.com/tang1693/KIKUmap) - (1.2k ⭐) - Native macOS menu-bar app for organizing Claude and ChatGPT chats into an interactive mind map, with activity status, desktop widgets, and Claude Code session support.
 - [**cui**](https://github.com/BMPixel/cui) - (1.1k ⭐) - A web UI for Claude Code agents.
 - [**Harp**](https://github.com/dominikmartn/harp) - (718 ⭐) - Unofficial Warp terminal fork with a sidebar for Claude Code and Codex sessions, agent status indicators, tab groups, and usage-limit displays.
+- [**Kivio Desktop**](https://github.com/kivio-app/kivio) - (678 ⭐) - Local desktop workbench that orchestrates Claude Code, Codex, Gemini CLI and other coding CLIs in one window, plus a built-in Rust agent, tray OCR/translation, and Lens.
 - [**claude-run**](https://github.com/kamranahmedse/claude-run) - (677 ⭐) - A beautiful web UI for browsing Claude Code conversation history.
 - [**Claude-code-ChatInWindows**](https://github.com/LKbaba/Claude-code-ChatInWindows) - (226 ⭐) - A Native UI for Windows That Makes Claude Code Instantly Better!
 - [**claude-code-costs**](https://github.com/philipp-spiess/claude-code-costs) - (204 ⭐) - Analyze your Claude Code conversation costs with interactive visualizations.
