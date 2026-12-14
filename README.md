@@ -839,6 +839,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ---
 
+- [**mcp-gate**](https://github.com/0718lol/mcp-gate) - Single-binary Rust zero-trust MCP firewall, OS sandbox (Seatbelt/Bubblewrap), bidirectional secret redactor, tool-poisoning detector, output compactor, and tamper-evident flight recorder for Claude Code and other MCP clients.
+
 ## 📊 Usage & Observability
 
 - [**CodexBar**](https://github.com/steipete/CodexBar) - (23.2k ⭐) - Show usage stats for OpenAI Codex and Claude Code, without having to login.
