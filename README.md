@@ -741,6 +741,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**open-backlink-kit**](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency MIT CLI, 7-tool local stdio MCP server, and Agent Skill (`SKILL.md`) for 12-point technical SEO & GEO (AI search) auditing and anchor-risk checks.
 
 ---
 
