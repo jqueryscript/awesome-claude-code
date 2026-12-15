@@ -888,6 +888,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**pyccsl**](https://github.com/wolfdenpublishing/pyccsl) - (83 ⭐) - Python Claude Code Status Line (PyCCSL, pronounced "pixel").
 - [**Claude-Monitor**](https://github.com/RISCfuture/Claude-Monitor) - (43 ⭐) - A menulet that tracks your Claude Code token usage.
 - [**cccost**](https://github.com/badlogic/cccost) - (26 ⭐) - Instrument Claude Code to track actual token usage and cost.
+- [**EdgeDock**](https://github.com/z5396120-maker/edgedock) - (1 ⭐) - macOS screen-edge rail showing every Claude Code, Codex and Antigravity session's progress, with permission requests approvable from the rail via the PermissionRequest hook, and 5h/7d quota per vendor.
 
 ---
 
