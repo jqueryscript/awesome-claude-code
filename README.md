@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**compactionguard**](https://github.com/aniketatgithub/compactionguard) - (0 ⭐) - Prevention-first context-compaction guard: PreCompact hook snapshots constraints, SessionStart re-injects dropped ones, and a transcript audit reports retained/mutated/dropped rules. Local-only, stdlib Python.
 
 ## 💻 IDE & Editor Integrations
 
