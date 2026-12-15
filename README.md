@@ -935,6 +935,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**qwen-code**](https://github.com/QwenLM/qwen-code) - (30.8k ⭐) - A command-line AI workflow tool adapted from Gemini CLI, optimized for Qwen3-Coder models with enhanced parser support & tool support.
 - [**crush**](https://github.com/charmbracelet/crush) - (29.1k ⭐) - The glamourous AI coding agent for your favourite terminal.
 - [**grok-cli**](https://github.com/superagent-ai/grok-cli) - (3.5k ⭐) - An open-source AI agent that brings the power of Grok directly into your terminal.
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 ---
 
