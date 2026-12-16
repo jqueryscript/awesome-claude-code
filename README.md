@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**usps-mail-mcp**](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key Claude Code plugin, Agent Skill (`skills/usps-physical-mail/SKILL.md`), and Streamable HTTP/stdio MCP server (`https://mcpmails.com/mcp/physical`) for sending real USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC.
 
 ---
 
