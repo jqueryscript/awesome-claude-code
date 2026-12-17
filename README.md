@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**giftanalyzer-mcp**](https://github.com/theguysaccount/giftanalyzer-mcp) - (0 ⭐) - Claude Code plugin, Agent Skill, and remote Streamable HTTP MCP / HTTP x402 server for checking 2026 holiday shipping cutoffs, browsing live eBay, Etsy, Amazon, and Open Library gifts free, and running paid AI social-profile gift curation.
 
 ---
 
