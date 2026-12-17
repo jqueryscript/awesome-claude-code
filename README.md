@@ -923,6 +923,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-mcpinstall**](https://github.com/undeadpickle/claude-code-mcpinstall) - (234 ⭐) - Easy guide to installing Claude Code MCPs globally on your machine.
 - [**claude-code-system-prompt**](https://github.com/matthew-lim-matthew-lim/claude-code-system-prompt) - (154 ⭐) - Claude Code's system prompt.
 - [**claudecode-best-practices**](https://github.com/rosmur/claudecode-best-practices) - (86 ⭐) - A collection of best practices and procedures for using Claude Code.
+- [**Claude_100**](https://github.com/lsszz2100/Claude_100) - (68 ⭐) - A 100-chapter Korean-language course that walks from Claude basics to Claude Code, skills, hooks, MCP servers, subagents, agent teams, RAG, evaluation, and deployment.
 
 ---
 
