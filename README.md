@@ -572,6 +572,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-forge**](https://github.com/sangrokjung/claude-forge) - (881 ⭐) - Claude Code plugin framework with agents, commands, skills, and security hooks.
 - [**cartographer**](https://github.com/kingbootoshi/cartographer) - (855 ⭐) - Claude Code plugin that maps and documents codebases of any size using parallel AI subagents.
 - [**plugins-for-claude-natives**](https://github.com/team-attention/plugins-for-claude-natives) - (832 ⭐) - A collection of Claude Code plugins for power users who want to extend Claude Code's capabilities beyond the defaults.
+- [**notched**](https://github.com/Notched-dev/notched) - Takes "done" away from the agent: a Stop hook runs your project's checks and blocks Claude Code until they pass, with a receipt of the evidence for every run. Local and free; optional model reviewers for planning and claim checks.
 - [**design-plugin**](https://github.com/0xdesign/design-plugin) - (785 ⭐) - A Claude Code plugin that helps you make confident UI design decisions through rapid iteration.
 - [**ralph-wiggum-marketer**](https://github.com/muratcankoylan/ralph-wiggum-marketer) - (781 ⭐) - A Claude Code Plugin that provides an autonomous AI copywriter.
 - [**claude-code**](https://github.com/laravel/claude-code) - (741 ⭐) - A collection of Claude Code plugins tailored for PHP / Laravel development.
