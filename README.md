@@ -582,6 +582,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-stretch**](https://github.com/pro-vi/cc-stretch) - (439 ⭐) - Claude Code plugin that presents short replies with clickable phrases that expand and collapse in place.
 - [**ensue-skill**](https://github.com/mutable-state-inc/ensue-skill) - (421 ⭐) - A persistent knowledge tree that grows with you - what you learn today enriches tomorrow's reasoning.
 - [**homunculus**](https://github.com/humanplane/homunculus) - (398 ⭐) - A Claude Code plugin that watches how you work, learns your patterns, and evolves itself to help you better.
+- [**loom**](https://github.com/ClickHouse/loom) - (324 ⭐) - Claude Code and Codex plugin for a self-hosted MCP server, maintained by ClickHouse, that gives agents shared long-term memory, document search with citations, and a code index of your repositories.
 - [**claude-show-your-work**](https://github.com/iamumeransari/claude-show-your-work) - (313 ⭐) - Claude Code plugin for displaying images, videos, and visual QA results in compatible terminals, with Playwright recordings and before-and-after comparisons.
 - [**compact-plus**](https://github.com/u-ichi/compact-plus) - (211 ⭐) - Claude Code plugin that preserves and restores working state around <code>/compact</code>.
 - [**claude-super-sidebar**](https://github.com/Zafer-Liu/claude-super-sidebar) - (156 ⭐) - Sidebar plugin for viewing Claude agent relationships, execution status, and conversation task flows, with a separate local session dashboard for Codex.
