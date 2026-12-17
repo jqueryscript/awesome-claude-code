@@ -208,6 +208,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**marketing-skills**](https://github.com/irinabuht12-oss/marketing-skills) - (8.3k ⭐) - 48 free Claude marketing skills for Google Ads, Meta Ads, SEO, and AI visibility, plus Ryze MCP.
 - [**skills**](https://github.com/trailofbits/skills) - (8.3k ⭐) - Trail of Bits Claude Code skills for security research, vulnerability detection, and audit workflows.
 - [**axton-obsidian-visual-skills**](https://github.com/trailofbits/skills) - (8.3k ⭐) - Trail of Bits Claude Code skills for security research, vulnerability detection, and audit workflows.
+- [**app-store-screenshots**](https://github.com/ParthJadhav/app-store-screenshots) - (8.3k ⭐) - Claude Code skill that builds a local screenshot editor with device frames, localized captions and App Store and Google Play exports.
 - [**pixelfx**](https://github.com/patch-gg/pixelfx) - (8.2k ⭐) - Code-based pixel art effects library with sprite-sheet exports and a Claude Code skill for creating and refining custom effects through visual review.
 - [**guizang-social-card-skill**](https://github.com/op7418/guizang-social-card-skill) - (8.2k ⭐) - Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs.
 - [**ffmpeg-skill**](https://github.com/kajisho5/ffmpeg-skill) - (8.2k ⭐) - Local FFmpeg Agent Skill for Claude Code, Cursor, and Codex with structured video and audio editing tools.
@@ -527,6 +528,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**PID-to-Knowledge-Graph**](https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph) - (304 ⭐) - Claude skill that extracts equipment connections, instruments, and control loops from scanned or digital piping and instrumentation diagrams.
 - [**anima**](https://github.com/Garinmckayl/anima) - (295 ⭐) - Claude Code skill for creating interactive isometric biology figures with cited mechanisms and standalone HTML output.
 - [**google-ai-mode-skill**](https://github.com/PleasePrompto/google-ai-mode-skill) - (294 ⭐) - Claude Code skill for free Google AI Mode search with citations.
+- [**ios-marketing-capture**](https://github.com/ParthJadhav/ios-marketing-capture) - (266 ⭐) - Claude Code skill for capturing the same SwiftUI screens across locales in the iOS Simulator using repeatable sample data.
 - [**claude-code-skills**](https://github.com/whawkinsiv/claude-code-skills) - (265 ⭐) - Complete software development lifecycle skills optimized for non-technical founders building SaaS applications with AI tools (Lovable, Replit, Claude Code).
 - [**skill-diet**](https://github.com/nicobailon/skill-diet) - (260 ⭐) - Skill for reducing instruction bloat, checking tool accuracy, and comparing task results before and after a skill rewrite.
 - [**Apple-Hig-Designer**](https://github.com/axiaoge2/Apple-Hig-Designer) - (233 ⭐) - A Claude Code Skill for designing professional interfaces following Apple Human Interface Guidelines.
