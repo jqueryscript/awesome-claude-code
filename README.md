@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**txguard**](https://github.com/aniketatgithub/txguard) - (0 ⭐) - Flight recorder for Claude Code sessions: journals tool calls via hooks and provides verified undo with conflict detection.
 
 ## 💻 IDE & Editor Integrations
 
