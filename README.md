@@ -741,6 +741,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**traxy**](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with a Claude Code plugin, remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`, OAuth), and `npx -y traxy-mcp` for ICP prospecting and LinkedIn and email outbound.
 
 ---
 
