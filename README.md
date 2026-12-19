@@ -406,6 +406,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**azure-skills**](https://github.com/microsoft/azure-skills) - (1.7k ⭐) - Microsoft agent plugin with skills and MCP server configurations for Azure development scenarios.
 - [**golive-skill**](https://github.com/mikehasa/golive-skill) - (1.6k ⭐) - Agent Skill and Node CLI for planning, approving, applying, and verifying product launch setup across hosting, domains, email, and payments.
 - [**design-engineer-auditor-package**](https://github.com/kylezantos/design-engineer-auditor-package) - (1.6k ⭐) - A Claude Code skill for motion design audits, trained on Emil Kowalski, Jakub Krehel, and Jhey Tompkins.
+- [**youtube-transcript-skills**](https://github.com/tubeagentkit/youtube-transcript-skills) - An Agent Skill for Claude Code, Cursor, and Codex that fetches YouTube transcripts with timestamps, searches YouTube and inside channels, and lists channel and playlist videos through a hosted API (API key required).
 - [**keep-codex-fast**](https://github.com/vibeforge1111/keep-codex-fast) - (1.6k ⭐) - A backup-first Codex skill for inspecting and maintaining local sessions, worktrees, logs, and project state.
 - [**rust-skills**](https://github.com/actionbook/rust-skills) - (1.6k ⭐) - Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing.
 - [**material-3-skill**](https://github.com/hamen/material-3-skill) - (1.6k ⭐) - Material Design 3 skill for Claude Code, with components, design tokens, theming, responsive layout, and MD3 audit support.
