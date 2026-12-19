@@ -544,6 +544,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
 
 ---
+- [**iconik-ai/agent-skills**](https://github.com/iconik-ai/agent-skills) - (0 ⭐) - Ten SKILL.md skills for Claude Code, Codex, Cursor and Gemini CLI, also installable as scanned, versioned copies from the Iconik AI registry.
 
 ## 🔌 Claude Plugins
 
