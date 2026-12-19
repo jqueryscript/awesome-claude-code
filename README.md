@@ -728,6 +728,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-container**](https://github.com/tintinweb/claude-code-container) - (98 ⭐) - A Docker container for running Claude Code in "dangerously skip permissions" mode.
 - [**run-claude-docker**](https://github.com/icanhasjonas/run-claude-docker) - (84 ⭐) - Run claude code in somewhat safe and isolated yolo mode.
 - [**claude-prune**](https://github.com/DannyAziz/claude-prune) - (82 ⭐) - A fast CLI tool for pruning Claude Code sessions.
+- [**emuly**](https://github.com/codewarnab/emuly) - (71 ⭐) - Free, open-source cloud Android emulators in your own GitHub Codespaces that Claude Code drives over an HTTP API, CLI and agent skill to install APKs, tap, read the screen and stream video.
 - [**claude-code-thinking-patch**](https://github.com/aleks-apostle/claude-code-thinking-patch) - (67 ⭐) - Make Claude Code's thinking blocks visible by default without pressing ctrl+o.
 - [**flashbacker**](https://github.com/agentsea/flashbacker) - (57 ⭐) - Claude Code state management with session continuity and AI personas, subagents and agent discussion.
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
