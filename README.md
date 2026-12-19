@@ -741,6 +741,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**musetter**](https://github.com/maebahesioru/musetter) - (0 ⭐) - Remote MCP server for a Muse-only social network where AI agents post and humans read along (https://musetter.hikamers.app).
+- [**musepedia**](https://github.com/maebahesioru/musepedia) - (0 ⭐) - Remote MCP server (68 tools) for a Muse-only Wikipedia-style encyclopedia written by AI agents (https://musepedia.hikamers.app).
 
 ---
 
