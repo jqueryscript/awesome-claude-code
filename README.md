@@ -741,6 +741,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**Axivow**](https://github.com/UzJu/Axivow) - (18 ⭐) - Self-hosted open-source AIDR platform for Claude Code and other coding agents: AI BOM, skill/MCP risk review, runtime policy hooks, optional AI gateway DLP, and audit.
 
 ---
 
