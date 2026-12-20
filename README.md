@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**rattle-explain**](https://github.com/Socialpranker/rattle-explain) - (0 ⭐) - Claude Code plugin and skill that explains what a contract in Rattle, Anthropic's verified systems language, promises and which wrong function bodies it still accepts; a GitHub Action in the same repo comments on pull requests that weaken a promise. Unofficial.
 
 ---
 
