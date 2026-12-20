@@ -539,6 +539,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Generative-Media-Skills**](https://github.com/SamurAIGPT/Generative-Media-Skills) - (44 ⭐) - Multi-modal Generative Media Skills for AI Agents (Claude Code, Cursor, Gemini CLI).
 - [**claude-skills-supercharged**](https://github.com/jefflester/claude-skills-supercharged) - (43 ⭐) - A "supercharged" implementation of Claude Code Skills – using Haiku prompt analysis/critical skill scoring and skill auto-injection for friction-free, context-driven workflows.
 - [**agentkits-marketing**](https://github.com/aitytech/agentkits-marketing) - (9 ⭐) - Marketing automation skills and agent workflows for Claude Code, Cursor, GitHub Copilot, and compatible AI assistants.
+- [**new-project-skill**](https://github.com/pitis/new-project-skill) - (0 ⭐) - Scaffolds a SaaS monorepo on pnpm, Turborepo, NestJS, Prisma 7, Better Auth and Stripe, and reports only after it installs, migrates and passes its checks.
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
@@ -588,6 +589,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**ux-review-toolkit**](https://github.com/pitis/ux-review-toolkit) - (1 ⭐) - Multi-agent UX review of a screen, URL or PR: five parallel lenses (UX laws, behavior, heuristics, WCAG 2.2, content) merged into one ranked report.
 
 ---
 
