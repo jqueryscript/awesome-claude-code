@@ -743,6 +743,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- **[claude-code-relay-doctor](https://github.com/97wow/claude-code-relay-doctor)** - Zero-dependency Node.js CLI to diagnose 401/403/404/429, proxy/TLS issues, and SSE streaming TTFT for Claude Code & Anthropic/OpenAI-compatible endpoints.
 
 ## 💻 IDE & Editor Integrations
 
