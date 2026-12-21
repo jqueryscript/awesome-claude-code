@@ -744,6 +744,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ---
 
+- [**supaseo-mcp**](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server: locally check robots.txt across 16 AI crawlers (GPTBot, PerplexityBot, ClaudeBot, OAI-SearchBot), llms.txt, XML sitemaps, and SSR meta/JSON-LD/page structure with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## 💻 IDE & Editor Integrations
 
 - [**CC GUI**](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) - (7.7k ⭐) - IntelliJ IDEA plugin with a visual interface for Claude Code, OpenAI Codex, and other AI coding CLIs.
