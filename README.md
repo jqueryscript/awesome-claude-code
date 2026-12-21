@@ -121,6 +121,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ## 🧠 Agent Skills
 
+- [**Mockatoo**](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) - (2 ⭐) - Hosted mock OAuth provider and skill for wiring Google, Microsoft, GitHub, and five other sign-in flows into local dev and Playwright E2E tests.
 - [**mattpocock skills**](https://github.com/mattpocock/skills) - (327.9k ⭐) - Skills for Real Engineers.
 - [**Superpowers**](https://github.com/obra/superpowers) - (321.7k ⭐) - Give Claude Code superpowers with a comprehensive skills library of proven techniques, patterns, and tools.
 - [**ECC**](https://github.com/affaan-m/ECC) - (307.0k ⭐) - Agent harness optimization system with skills, memory, security practices, and research-first workflows for Claude Code, Codex, OpenCode, Cursor, and related tools.
