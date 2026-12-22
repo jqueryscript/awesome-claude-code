@@ -116,6 +116,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
 - [**AgentCheck**](https://github.com/devlyai/AgentCheck) - (48 ⭐) - Local AI-powered code review agents for Claude Code.
 - [**claude-agents**](https://github.com/tddworks/claude-agents) - (20 ⭐) - A collection of specialized AI agents for Claude Code that enhance software development workflows with focused expertise in specific domains.
+- [**Diaulos**](https://github.com/Dr1mS/Diaulos) - (0 ⭐) - Claude Code plugin that lets Claude Code, Codex, Antigravity (agy) and Mistral Vibe sessions message each other and wakes the idle ones, on one machine or across networks.
 
 ---
 
