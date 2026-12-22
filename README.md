@@ -116,6 +116,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
 - [**AgentCheck**](https://github.com/devlyai/AgentCheck) - (48 ⭐) - Local AI-powered code review agents for Claude Code.
 - [**claude-agents**](https://github.com/tddworks/claude-agents) - (20 ⭐) - A collection of specialized AI agents for Claude Code that enhance software development workflows with focused expertise in specific domains.
+- [**MAO**](https://trymao.dev/) - (0 ⭐) - Native desktop canvas that runs Claude Code, Codex, Gemini CLI, Grok, OpenCode, Antigravity, Kimi Code and shell agents as connected terminals that hand tasks to each other, with an Orchestrator role and git worktree layers for parallel work.
 
 ---
 
