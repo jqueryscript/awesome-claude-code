@@ -836,6 +836,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
+- [**veselo-ai**](https://github.com/KOLAYDER69/veselo-ai) - Open-source CLI (`npx veselo-ai`), SDKs, and docs for Veselo AI's Anthropic-compatible `/v1/messages` endpoint and remote Streamable HTTP MCP server (`https://veselo.ai/mcp`) supporting Claude Code across 200+ models.
 
 ---
 
