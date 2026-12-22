@@ -588,6 +588,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**StaticBox**](https://github.com/staticbox-co/staticbox) - Hosted Chrome MCP server and Claude Code plugin that stays signed in across runs for checking staging and preview sites behind a login ([staging checks](https://staticbox.co/staging?ref=jqueryscript_cc) | [vs Browserbase](https://staticbox.co/vs/browserbase?ref=jqueryscript_cc)).
 
 ---
 
