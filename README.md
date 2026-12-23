@@ -93,6 +93,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**ClaudeCodeAgents**](https://github.com/darcyegb/ClaudeCodeAgents) - (782 ⭐) - A set of useful QA agents for Claude Code.
 - [**claude-code-unified-agents**](https://github.com/stretchcloud/claude-code-unified-agents) - (752 ⭐) - A comprehensive collection of specialized Claude Code sub-agents combining the best features from multiple community repositories.
 - [**ralph-claude-code**](https://github.com/DmitrySolana/ralph-claude-code) - (740 ⭐) - Autonomous AI development loop for Claude Code with intelligent exit detection.
+- [**kwant**](https://github.com/alexsergivan/kwant) - (725 ⭐) - Self-hosted team of AI bots in one Rust binary that runs on your Claude Code, Codex, or Grok login, with @mention handoffs, scheduled routines, and approval before risky steps. AGPL-3.0.
 - [**pilotfish**](https://github.com/Nanako0129/pilotfish) - (717 ⭐) - Multi-model orchestration for Claude Code: a frontier model plans, lower-cost models execute, and verification checks the result.
 - [**infinite-agentic-loop**](https://github.com/disler/infinite-agentic-loop) - (621 ⭐) - An experimental project demonstrating Infinite Agentic Loop in a two-prompt system using Claude Code.
 - [**dotclaude**](https://github.com/FradSer/dotclaude) - (596 ⭐) - A comprehensive development environment with specialized AI agents for code review, security analysis, and technical leadership.
