@@ -879,6 +879,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**agentplay**](https://github.com/Entelligence-AI/agentplay) - (371 ⭐) - Replays coding-agent sessions on a map and timeline so you can follow each step of a run.
 - [**Agent Theater**](https://github.com/tarqmamdouh/agent-theater) - (317 ⭐) - Local pixel-art dashboard that reads Claude Code session logs to show agents, workflow stages, and run progress live. It can also export time-lapses of past runs.
 - [**claude-code-monitor**](https://github.com/onikan27/claude-code-monitor) - (315 ⭐) - Real-time dashboard for monitoring multiple Claude Code sessions from a CLI and mobile web UI on macOS.
+- [**QuotaView**](https://github.com/Duoasa/QuotaView) - (276 ⭐) - Native Swift/Metal macOS Dynamic Island for Claude Code and 16 other AI coding agents with 5h/weekly quota rings, live prompt cache hit rates, 53×7 token heatmaps, in-notch approvals, and one-click Terminal/iTerm2/Desktop jumping.
 - [**claude-pulse**](https://github.com/nikitadoudikov/claude-pulse) - (247 ⭐) - Live Claude Code dashboard for token use, context health, tool calls, session recovery, and mobile approvals.
 - [**opensync**](https://github.com/LKbaba/Claude-code-ChatInWindows) - (226 ⭐) - Dashboards for OpenCode, Claude Code, Codex, Factory Droid and more.
 - [**claude-code-leaderboard**](https://github.com/grp06/claude-code-leaderboard) - (189 ⭐) - This CLI automatically monitors your token usage and posts your stats to the leaderboard after each Claude Code session.
