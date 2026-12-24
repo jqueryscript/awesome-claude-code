@@ -759,6 +759,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-test-runner**](https://github.com/firstloophq/claude-code-test-runner) - (24 ⭐) - An automated E2E natural language test runner built on Claude Code.
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
+- [**chinese-llm-coding-kit**](https://github.com/liubinwork-ux/chinese-llm-coding-kit) - Zero-dependency Node.js CLI, config templates, and streaming TTFT benchmark for running 16 Chinese LLMs (DeepSeek V4, Kimi K3.1 Pro, Qwen4 Max, GLM-5.4, MiniMax M4) in Claude Code, OpenCode, Cursor, and Cline.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
