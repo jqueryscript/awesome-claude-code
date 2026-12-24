@@ -119,6 +119,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-agents**](https://github.com/tddworks/claude-agents) - (20 ⭐) - A collection of specialized AI agents for Claude Code that enhance software development workflows with focused expertise in specific domains.
 
 ---
+- [**Appcanto MCP**](https://github.com/Younkyum/appcanto-mcp) - Hosted Streamable HTTP MCP server for querying App Store, Google Play, AdMob and AdSense revenue, GA4 metrics, payout estimates, chart and keyword ranks, and reviews from Claude Code (read-only Finance keys available).
 
 ## 🧠 Agent Skills
 
