@@ -815,6 +815,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
 
+- [**FleetAI Console**](https://github.com/yonggunyoung/fleetai-console) - Self-hosted Windows multi-PC companion GUI & phone PWA for Claude Code, Codex, Antigravity, and Gemini CLI with 30fps hardware H.264 remote control, multi-screen grid, smart clipboard, and 1-click no-domain HTTPS (EN/KO/JA, Free for 2 PCs).
+
 ---
 
 ## 🏗️ Infrastructure & Proxies
