@@ -759,6 +759,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-test-runner**](https://github.com/firstloophq/claude-code-test-runner) - (24 ⭐) - An automated E2E natural language test runner built on Claude Code.
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
+- [**vars**](https://github.com/helpvarsai-alt/vars) - (1 ⭐) - Local guard for AI coding agents: snapshots project files before an agent edits them, caps agent spend, undoes changes, and scrubs secrets. One static Rust binary (~1.6 MB) with zero runtime dependencies; restores 20,000 files (81.9 MB) in 8.81 s.
+
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
