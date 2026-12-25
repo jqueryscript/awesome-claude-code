@@ -559,6 +559,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
+- [**Bump.fm Artist Audio & Rig Tools**](https://github.com/BumpIntoPresent/bump-tools-mcp) - 8 modular Agent Skills and Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner, and MIDI tools (free Bump.fm Artist Account).
 
 ---
 
