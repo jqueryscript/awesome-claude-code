@@ -145,8 +145,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-scientific-skills**](https://github.com/K-Dense-AI/claude-scientific-skills) - (57.8k ⭐) - A set of ready to use scientific skills for Claude.
 - [**academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) - (57.7k ⭐) - Academic Research Skills for Claude Code: research → write → review → revise → finalize.
 - [**obsidian-skills**](https://github.com/obsidianmd/obsidian-skills) - (53.2k ⭐) - Official Obsidian skills for working with the Obsidian CLI, Markdown notes, Bases, and JSON Canvas files.
-- [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) - (50.0k ⭐) - A catalog of 1,900+ agentic skills with a CLI, local MCP server, plugins, and workbench for skill discovery and planning.
-- [**sickn33**](https://github.com/sickn33/antigravity-awesome-skills) - (50.0k ⭐) - The Ultimate Collection of 130+ Agentic Skills for Claude Code/Antigravity/Cursor.
+- [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) - (50.0k ⭐) - A catalog of [agent skills](https://aaskills.tech/) with a CLI, local MCP server, plugins, and workbench for skill discovery and planning.
 - [**reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) - (44.9k ⭐) - Reverse engineering and authorized penetration testing skill for AI coding agents.
 - [**Claude-Code-Game-Studios**](https://github.com/Donchitos/Claude-Code-Game-Studios) - (40.1k ⭐) - Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 - [**add-skill**](https://github.com/vercel-labs/add-skill) - (40.0k ⭐) - Install agent skills onto your coding agents from any git repository.
