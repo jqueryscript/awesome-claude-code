@@ -606,6 +606,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**snagbook**](https://github.com/SnagBook/snagbook) - (1 ⭐) - Claude Code plugin and CLI that keep bugs and tech debt as plain Markdown files in your repo, so Claude files what it should not fix now and proposes open entries when it plans the next change.
 
 ---
 
