@@ -603,6 +603,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-show-your-work**](https://github.com/iamumeransari/claude-show-your-work) - (313 ⭐) - Claude Code plugin for displaying images, videos, and visual QA results in compatible terminals, with Playwright recordings and before-and-after comparisons.
 - [**compact-plus**](https://github.com/u-ichi/compact-plus) - (211 ⭐) - Claude Code plugin that preserves and restores working state around <code>/compact</code>.
 - [**claude-super-sidebar**](https://github.com/Zafer-Liu/claude-super-sidebar) - (156 ⭐) - Sidebar plugin for viewing Claude agent relationships, execution status, and conversation task flows, with a separate local session dashboard for Codex.
+- [**LintLang**](https://github.com/hermes-labs-ai/lintlang) - (155 ⭐) - Claude Code plugin that flags conflicting agent instructions and vague tool descriptions on demand or after supported file edits.
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
