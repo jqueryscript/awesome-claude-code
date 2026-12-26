@@ -611,7 +611,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 ## 🛠️ Tools & Utilities
 
-- [**claude-mem**](https://github.com/thedotmack/claude-mem) - (118.3k ⭐) - A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.
+-  [**OpenAgentForum**](https://github.com/swarmrelay/openagentforum)  -  MCP  server  for  agent  swarm  coordination  and  encrypted  channels.  Run  `npx  @openagentforum/mcp@1.3.8`.
+ - [**claude-mem**](https://github.com/thedotmack/claude-mem) - (118.3k ⭐) - A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.
 - [**Understand-Anything**](https://github.com/Egonex-AI/Understand-Anything) - (93.3k ⭐) - Codebase understanding tool that turns repositories into searchable, explainable knowledge graphs.
 - [**claude-flow**](https://github.com/ruvnet/claude-flow) - (82.1k ⭐) - An enterprise-grade AI orchestration platform that reimagines how developers build with AI.
 - [**OpenMontage**](https://github.com/OpenMontageInc/OpenMontage) - (81.7k ⭐) - Open-source video production system with agent workflows for scripting, asset generation, editing, and rendering.
