@@ -117,6 +117,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
 - [**AgentCheck**](https://github.com/devlyai/AgentCheck) - (48 ⭐) - Local AI-powered code review agents for Claude Code.
 - [**claude-agents**](https://github.com/tddworks/claude-agents) - (20 ⭐) - A collection of specialized AI agents for Claude Code that enhance software development workflows with focused expertise in specific domains.
+- [**doffice**](https://github.com/YaakovTzedek/doffice) - (1 ⭐) - Run Claude Code on your own computer from WhatsApp, with ChatGPT, Grok and Muse reviewing the work through one MCP office.
 
 ---
 
