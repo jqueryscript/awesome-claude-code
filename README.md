@@ -715,6 +715,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**greplica**](https://github.com/Autoloops/greplica) - (444 ⭐) - Persistent engineering memory that indexes repository structure, code, and session transcripts for Claude Code and Codex.
 - [**Claude Code Tamagotchi**](https://github.com/Ido-Levi/claude-code-tamagotchi) - (438 ⭐) - A digital friend that lives in your Claude Code statusline and keeps you company while you build cool stuff.
 - [**ClaudeForge**](https://github.com/alirezarezvani/ClaudeForge) - (434 ⭐) - A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code.
+- [**ClickHouse Loom**](https://github.com/ClickHouse/loom) - (400 ⭐) - Open-source, self-hosted context plane for coding agents combining shared team memory, internal docs linked to code, and a shared code index and code graph over MCP (plus `clickhouse-loom-lite` on PyPI for solo local use).
 - [**ClaudeUsageBar**](https://github.com/Artzainnn/ClaudeUsageBar) - (353 ⭐) - Track your Claude.ai usage right from your Mac menu bar.
 - [**Cheap Agent**](https://github.com/muaaz9329/cheap-ag) - (337 ⭐) - MCP server that delegates code edits to a lower-cost model while Claude Code or Codex handles planning and review.
 - [**SuperClaude**](https://github.com/gwendall/superclaude) - (325 ⭐) - Supercharge your GitHub workflow with Claude AI.
