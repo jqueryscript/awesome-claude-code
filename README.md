@@ -942,6 +942,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-mcpinstall**](https://github.com/undeadpickle/claude-code-mcpinstall) - (234 ⭐) - Easy guide to installing Claude Code MCPs globally on your machine.
 - [**claude-code-system-prompt**](https://github.com/matthew-lim-matthew-lim/claude-code-system-prompt) - (154 ⭐) - Claude Code's system prompt.
 - [**claudecode-best-practices**](https://github.com/rosmur/claudecode-best-practices) - (86 ⭐) - A collection of best practices and procedures for using Claude Code.
+- [**widget-prompt-library**](https://github.com/Hongchen11/widget-prompt-library) - (0 ⭐) - Copy-paste prompts for generating UI widgets and web motion effects with Claude Code and other AI coding tools, with a live demo.
 
 ---
 
