@@ -855,6 +855,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
+- [**RunAIAPI MCP**](https://github.com/xiaosanpao/runaiapi-mcp) - Unified Anthropic- (`/api/v1/messages`) and OpenAI-compatible AI API gateway + Remote/stdio MCP server (`https://runaiapi.com/api/mcp`) for 47 LLM, image, video, and TTS models with per-key USD spend caps and keyless cost estimation tools.
 
 ---
 
