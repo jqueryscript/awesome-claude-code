@@ -762,6 +762,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**Alook**](https://github.com/alookai/alook) - (1.7k ⭐) - Open-source (Apache-2.0) multiplayer team chat for collaborating with local Claude Code, Codex, and OpenCode agents in shared channels, plus free browser-local utilities ([Session Viewer & Redactor](https://alook.ai/tools/claude-code-session-viewer), [Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder)).
 
 ## 💻 IDE & Editor Integrations
 
