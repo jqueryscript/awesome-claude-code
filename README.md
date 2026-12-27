@@ -760,6 +760,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**Unhidea Research MCP**](https://unhidea.com/en/mcp) - Strictly read-only remote Streamable HTTP & OAuth 2.0 (`research:read`) MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 workflow prompts for institutional equity research commentary, cross-bank briefings, live market flash/calendars, U.S. Congress trades, and SPX options stress.
 
 ---
 
