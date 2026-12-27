@@ -760,6 +760,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**is-this-skill-safe**](https://github.com/9bzero/is-this-skill-safe) - (0 ⭐) - Zero-dependency local scanner that checks agent skills and MCP configs before install, including Arabic/BiDi deception; blind held-out recall 0.73, precision 0.97, failures published.
+- [**should-this-tool-call-run**](https://github.com/9bzero/should-this-tool-call-run) - (0 ⭐) - Policy firewall for tool calls with a Claude Code PreToolUse hook and live MCP proxy (stdio + HTTP/SSE), approval UI, rate limits and secret redaction.
 
 ---
 
