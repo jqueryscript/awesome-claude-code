@@ -840,7 +840,8 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**ccflare**](https://github.com/snipeship/ccflare) - (1.1k ⭐) - The ultimate Claude API proxy with intelligent load balancing across multiple accounts.
 - [**ccNexus**](https://github.com/lich0821/ccNexus) - (970 ⭐) - A smart API endpoint rotation proxy for Claude Code.
 - [**Context-Gateway**](https://github.com/Compresr-ai/Context-Gateway) - (647 ⭐) - An agentic proxy that enhances any AI agent workflow with instant history compaction and context optimization tools.
-- [**claude-code-proxy**](https://github.com/seifghazi/claude-code-proxy) - (520 ⭐) - Proxy that captures and visualizes in-flight Claude Code requests and conversations.
+- [**claude-code-proxy**](https://github.com/seifghazi/claude-code-proxy) - (520 ⭐) - Proxy that captures and visualizes in-flight Claude Code requests and
+- [**9RouterX**](https://github.com/yanstd888/9routerx) - (426 ⭐) - Self-hosted LLM gateway in one Go binary that routes Claude Code (plus Codex, Cursor, and Cline) across 416 provider entries with 248 free models, auto-failover, and per-key budgets.
 - [**anthropic-proxy**](https://github.com/maxnowack/anthropic-proxy) - (415 ⭐) - A proxy server that converts Anthropic API requests to OpenAI format and sends them to OpenRouter, used to use Claude Code with OpenRouter.
 - [**cc-remote**](https://github.com/AkaraChen/cc-remote) - (413 ⭐) - Runs Claude Code on a remote host over SSH and executes its tool calls on your local machine through an ACP client.
 - [**claude-gemini-bridge**](https://github.com/tkaufmann/claude-gemini-bridge) - (409 ⭐) - Intelligent integration between Claude Code and Google Gemini for large-scale code analysis.
