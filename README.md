@@ -760,6 +760,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**cc-monitor-worker**](https://github.com/cometkim/cc-monitor-worker) - (23 ⭐) - Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine.
 - [**shotgun-alpha**](https://github.com/shotgun-sh/shotgun-alpha) - (3 ⭐) - Codebase-aware spec engine for Cursor, Claude Code & Lovable.
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
+- [**mcp-diet**](https://github.com/emirflux/mcp-diet) - Zero-dependency Node 18+ CLI and local browser profiler that measures MCP `tools/list` token overhead before your first prompt and deterministically slims verbose tool descriptions while preserving schema keys (MIT).
 
 ---
 
