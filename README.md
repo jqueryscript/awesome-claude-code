@@ -762,6 +762,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**conductor**](https://conductor.build/) - Run a bunch of Claude Codes in parallel.
 
 ---
+- [**IPtorch Patent Search MCP**](https://iptorch.com/free-patent-search-connector) - Key-free remote Streamable HTTP MCP server (`https://iptorch.com/mcp/open`) and Claude connector for full-text mechanical patent prior-art search across 6.2M US grants (1976+) and EP publications (Dec 1978+), with verbatim quotes and claim charts.
 
 ## 💻 IDE & Editor Integrations
 
