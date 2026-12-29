@@ -814,6 +814,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude-Code-Web-GUI**](https://github.com/binggg/Claude-Code-Web-GUI) - (71 ⭐) - Browse, view and share your Claude Code sessions - runs entirely in browser, no server required!
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
+- [**Align**](https://github.com/kevinflynn0503/align) - Free ($0) open-source macOS (Apple Silicon arm64) workbench for running parallel Claude Code, Codex, OpenCode, and other local coding CLIs in isolated Git worktrees backed by `.work/nodes.yaml`, with per-run skill and `align` MCP injection (leaves `~/.claude` untouched), a unified `Needs you` prompt queue, and pre-merge candidate diff review (~156 MB Apple-notarized DMG; Apache-2.0 original code, `third_party/multica/` under Multica License).
 
 ---
 
