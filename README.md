@@ -855,6 +855,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
+- [**AgentShunt**](https://github.com/Smartkamel/agentshunt) - (0 ⭐) - Local DevTools proxy and runtime firewall for Claude Code, Codex, and Gemini CLI with prompt cache break diffs, MCP tool schema drift detection, two way secret redaction across SSE streams, loop circuit breaking, and an offline JSONL session auditor.
 
 ---
 
