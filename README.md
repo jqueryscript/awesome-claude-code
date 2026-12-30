@@ -816,6 +816,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
 
 ---
+- [**LiveClaude**](https://github.com/LeandroCannizzaro/LiveClaude) - (5 ⭐) - Cross-platform OS-native supervisor, Avalonia desktop app with embedded terminal, and two native TUIs (ANSI & Terminal.Gui) to keep Claude Code Remote Control, Cursor My Machines, Codex, and Antigravity sessions alive across crashes and reboots.
 
 ## 🏗️ Infrastructure & Proxies
 
