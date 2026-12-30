@@ -559,6 +559,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**BFL Agent Skills**](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [**Manus Skills**](https://manus.im/blog/manus-skills) - Manus' official agent skills.
 - [**Firecrawl Skills**](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
+- [**ai-search-readiness**](https://github.com/verpeak/ai-search-json-ld-templates) - MIT-licensed Agent Skill (`SKILL.md`) and starter templates for auditing AI crawler `robots.txt` rules, Cloudflare WAF blocks, `/llms.txt`, `/pricing.md`, and server-rendered Product/Offer JSON-LD.
 
 ---
 
