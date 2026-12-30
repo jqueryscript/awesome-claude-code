@@ -750,6 +750,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-thinking-patch**](https://github.com/aleks-apostle/claude-code-thinking-patch) - (67 ⭐) - Make Claude Code's thinking blocks visible by default without pressing ctrl+o.
 - [**flashbacker**](https://github.com/agentsea/flashbacker) - (57 ⭐) - Claude Code state management with session continuity and AI personas, subagents and agent discussion.
 - [**Severance**](https://github.com/blas0/Severance) - (49 ⭐) - A semantic memory system designed for Claude Code.
+- [**aheno**](https://github.com/farilyaz/ahenobarbus) - (48 ⭐) - Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and jobs slow or pause when a Mac gets hot or runs out of memory.
 - [**ccguard**](https://github.com/pomterre/ccguard) - (45 ⭐) - Automated enforcement of net-negative LOC, complexity constraints, and quality standards for Claude code.
 - [**claude-code-specs-generator**](https://github.com/kellemar/claude-code-specs-generator) - (42 ⭐) - A documentation and context management system for AI-assisted development, inspired by Amazon's Kiro IDE.
 - [**claude-code-voice**](https://github.com/mckaywrigley/claude-code-voice) - (41 ⭐) - Hands-free voice control for Claude Code on macOS.
