@@ -855,6 +855,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**castari-proxy**](https://github.com/castar-ventures/castari-proxy) - (90 ⭐) - Use Claude Agent SDK and Claude Code with other providers/models.
 - [**claude-code-open**](https://github.com/Davincible/claude-code-open) - (70 ⭐) - Claude Code with any LLM provider (OpenRouter, Gemini, Kimi K2).
 - [**Claudify**](https://github.com/neno-is-ooo/claudify) - (32 ⭐) - Use Claude Code as an LLM provider with your subscription flat fee instead of pay-per-token API keys.
+- [**ChronoVM**](https://github.com/apenugon/chronovm) - Bare-metal Linux 6.12 KVM microVMs and Tier-0 Wasm sandboxes for Claude Code agent swarms (`claude mcp add --transport http chronovm https://chronovm.com/mcp`), with ~2 ms live Merkle CoW forking, live dynamic CPU/RAM scaling, 50 ms 3-way parallel merges, `$0/hr` HITL freeze, and verifiable Ed25519 receipts.
 
 ---
 
