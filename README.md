@@ -606,6 +606,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**auto-handoff**](https://github.com/obie/auto-handoff) - (106 ⭐) - Claude Code plugin that saves a handoff document after an idle period so a fresh session can resume the work.
 - [**claude-code-plugin**](https://github.com/browserbase/claude-code-plugin) - (74 ⭐) - Browserbase plugin for Claude Code - Use cloud browsers with Claude Code instead of local Chrome.
 - [**claude-toons**](https://github.com/achimala/claude-toons) - (39 ⭐) - Claude Code plugin that shows animated task-themed cartoons beneath the status spinner.
+- [**memorysync-plugins**](https://github.com/memorysyncio/memorysync-plugins) - Claude Code plugin for long-term memory backed by MemorySync's hosted MCP server (https://memorysync.io/mcp): recalls relevant memories at session start and on substantial prompts, scopes facts per git repository, and adds /memorysync:remember and /memorysync:recall.
 
 ---
 
