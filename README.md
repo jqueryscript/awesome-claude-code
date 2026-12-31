@@ -814,6 +814,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Claude-Code-Web-GUI**](https://github.com/binggg/Claude-Code-Web-GUI) - (71 ⭐) - Browse, view and share your Claude Code sessions - runs entirely in browser, no server required!
 - [**ccmate-release**](https://github.com/djyde/ccmate-release) - (56 ⭐) - A GUI for Claude Code.
 - [**Claude in a Box**](https://github.com/juancgarza/claude-in-a-box) - (51 ⭐) - A ChatGPT Canvas-style interface for Claude Code running in E2B sandboxes.
+- [**Moirai**](https://github.com/norika1207-lab/MOIRAI-ForEverything) - Free macOS (Apple Silicon) app that collects the images, videos, music, and files made in Claude Code and Codex sessions, grouped by session, with a canvas, a storyboard, and per-session disk usage. Closed source.
 
 ---
 
