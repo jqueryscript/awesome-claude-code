@@ -549,6 +549,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**Apple-Hig-Designer**](https://github.com/axiaoge2/Apple-Hig-Designer) - (233 ⭐) - A Claude Code Skill for designing professional interfaces following Apple Human Interface Guidelines.
 - [**Uberdesigner Studio**](https://github.com/bogdan239/uberdesigner-studio) - (174 ⭐) - Claude Code skill that opens a local visual editor for selecting page elements, editing text and styles, and saving changes to the site's source files.
 - [**claude-code-voice-skill**](https://github.com/abracadabra50/claude-code-voice-skill) - (173 ⭐) - Skill to talk to Claude about your projects over the phone.
+- [**Mint Three.js Skills**](https://github.com/mintdotgg/mint-threejs-skills) - (133 ⭐) - MIT-licensed Agent Skills for building, inspecting, and debugging browser-based Three.js apps, GLB viewers, and 3D asset workflows with Mint MCP.
 - [**nano-image-generator-skill**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - A Claude Code skill for generating images using Gemini 3 Pro Preview (Nano Banana Pro).
 - [**solid-skills**](https://github.com/lxfater/nano-image-generator-skill) - (129 ⭐) - AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture.
 - [**claude-cs**](https://github.com/nbashaw/claude-cs) - (91 ⭐) - A Claude Code skill that helps you build custom customer support automation for your company.
