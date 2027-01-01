@@ -954,6 +954,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**qwen-code**](https://github.com/QwenLM/qwen-code) - (30.8k ⭐) - A command-line AI workflow tool adapted from Gemini CLI, optimized for Qwen3-Coder models with enhanced parser support & tool support.
 - [**crush**](https://github.com/charmbracelet/crush) - (29.1k ⭐) - The glamourous AI coding agent for your favourite terminal.
 - [**grok-cli**](https://github.com/superagent-ai/grok-cli) - (3.5k ⭐) - An open-source AI agent that brings the power of Grok directly into your terminal.
+- [**Mixdog**](https://github.com/tribgames/mixdog) - (505 ⭐) - Open-source (Apache-2.0) all-in-one desktop & CLI coding agent on a native Rust harness for multi-model orchestration, parallel sub-agents, automatic fallback, and SSH/mobile QR handoff.
 
 ---
 
