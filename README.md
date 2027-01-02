@@ -565,6 +565,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 ## 🔌 Claude Plugins
 
 - [**ponytail**](https://github.com/DietrichGebert/ponytail) - (194.6k ⭐) - Makes your AI agent think like the laziest senior dev in the room.
+- [Artificial Persona](https://github.com/Artificial-Persona/artificial-persona-plugins) - Portable memory, `AGENTS.md` instructions, drive files, skills, and isolated MCP connections shared across Claude Code, Codex, and Cursor (`https://mcp.artificialpersona.org/mcp`).
 - [**claude-hud**](https://github.com/jarrodwatts/claude-hud) - (29.3k ⭐) - A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress.
 - [**compound-engineering-plugin**](https://github.com/EveryInc/compound-engineering-plugin) - (26.2k ⭐) - Official Compound Engineering plugin for Claude Code, Codex, Cursor, and other coding agents.
 - [**elephant-goldfish-model**](https://github.com/google/elephant-goldfish-model) - (21.3k ⭐) - Google plugin for drafting software specifications with project context and reviewing them with fresh subagents before implementation.
