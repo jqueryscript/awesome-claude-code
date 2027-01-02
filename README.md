@@ -821,6 +821,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 
 - [**OmniRoute**](https://github.com/cheaper-inference/OmniRoute) - (90.0k ⭐) - AI gateway that gives Claude Code and other coding agents one endpoint for multiple model providers, with quota-aware routing and automatic failover.
 - [**CLIProxyAPI**](https://github.com/router-for-me/CLIProxyAPI) - (59.0k ⭐) - API service that wraps Antigravity, Codex, Claude Code, and Grok Build behind OpenAI-, Gemini-, Claude-, and Codex-compatible endpoints.
+- - [**Jarbird**](https://jarbird.com) - (0 ⭐) - OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 - [**Magpie**](https://github.com/yetone/magpie) - (39.0k ⭐) - Menu bar and terminal app for choosing model providers for Claude Code, Codex, and other coding agents.
 - [**claude-code-router**](https://github.com/musistudio/claude-code-router) - (38.2k ⭐) - Uses Claude Code as the foundation for coding infrastructure, allowing interaction with the model while enjoying updates.
 - [**9router**](https://github.com/decolua/9router) - (32.6k ⭐) - Routes Claude Code, Codex, Cursor, Cline, and other coding agents to dozens of model providers with automatic fallback.
